@@ -1,3 +1,4 @@
+
 ### Running a scan
 
 Use the `scan` command with the `-n` (or `--number`) option.
